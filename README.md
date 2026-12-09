@@ -1,8 +1,8 @@
-# Calendario de videos
+# Calendario de contenido
 
-Calendario para planear ideas de videos y marcarlas como hechas o pendientes.
+Calendario para planear ideas de videos, con imágenes, y marcarlas como hechas o pendientes.
 
-- **Ver:** abre la página de GitHub Pages.
-- **Editar:** agrega `?editar` al final del link. Ahí también puedes cambiar el color del calendario. Cuando termines, pulsa **Descargar ideas.json** y súbelo a este repo reemplazando el anterior. En uno o dos minutos todos ven los cambios.
+- **Ver (para compartir):** https://hectornayibcc-bot.github.io/Calendario-de-Contenido/
+- **Editar:** https://hectornayibcc-bot.github.io/Calendario-de-Contenido/?editar
 
-Las ideas viven en `ideas.json`.
+La primera vez que abras el modo edición en un dispositivo, la página te pide un token de GitHub (los pasos vienen en la misma página). Después, cada cambio, imagen y color se guarda solo en este repo: las ideas en `ideas.json` y las imágenes en `imagenes/`.
