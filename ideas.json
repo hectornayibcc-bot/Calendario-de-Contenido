@@ -6,7 +6,9 @@
       "title": "Curiosidades de Ditto",
       "platform": "TikTok",
       "date": "2026-12-09",
+      "pub": "",
       "notes": "Video sobre ditto, curiosidades sobre el pokemon",
+      "script": "",
       "done": false,
       "created": 1796857314868,
       "images": [
@@ -18,8 +20,10 @@
       "title": "Cartas de Onidrill",
       "platform": "TikTok",
       "date": "2026-12-10",
+      "pub": "",
       "notes": "Solo falta una carta para saber el marco completo",
-      "done": false,
+      "script": "",
+      "done": true,
       "created": 1796857687972,
       "images": [
         "imagenes/vmxgqo9esej9m-mxgqo9es0.jpg"
@@ -30,7 +34,9 @@
       "title": "Accesorios de tcg pokemon center",
       "platform": "TikTok",
       "date": "2026-12-11",
+      "pub": "",
       "notes": "https://www.pokebeach.com/2026/12/china-enters-the-mega-era-with-soaring-above-the-rest-set-featuring-exclusive-mega-mawile-ex",
+      "script": "",
       "done": false,
       "created": 1796857943150,
       "images": []
@@ -40,7 +46,9 @@
       "title": "Carta Mawile exclusiva de china",
       "platform": "TikTok",
       "date": "2026-12-12",
+      "pub": "",
       "notes": "https://www.pokebeach.com/2026/12/china-enters-the-mega-era-with-soaring-above-the-rest-set-featuring-exclusive-mega-mawile-ex",
+      "script": "",
       "done": false,
       "created": 1796858012359,
       "images": []
@@ -50,7 +58,9 @@
       "title": "Nuevas thins mega rayquaza y eevee",
       "platform": "TikTok",
       "date": "2026-12-13",
+      "pub": "",
       "notes": "https://www.pokebeach.com/2026/12/heroic-charge-tins-revealed-for-february-featuring-pikachu-ex-eevee-ex-and-mega-rayquaza-ex",
+      "script": "",
       "done": false,
       "created": 1796858037683,
       "images": []
