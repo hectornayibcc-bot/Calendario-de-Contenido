@@ -61,7 +61,7 @@
       "pub": "",
       "notes": "https://www.pokebeach.com/2026/12/heroic-charge-tins-revealed-for-february-featuring-pikachu-ex-eevee-ex-and-mega-rayquaza-ex",
       "script": "",
-      "done": true,
+      "done": false,
       "created": 1796858037683,
       "images": []
     },
@@ -189,6 +189,20 @@
       "created": 1797315492963,
       "images": [
         "imagenes/vmxob8m03j3q7-mxob8m030.jpg"
+      ]
+    },
+    {
+      "id": "vmxobxagxut3m",
+      "title": "Los mejores 5 regalos que le puedes dar a alguien que le gusta Pokemon",
+      "platform": "TikTok",
+      "date": "2026-12-22",
+      "pub": "",
+      "notes": "",
+      "script": "",
+      "done": false,
+      "created": 1797316644417,
+      "images": [
+        "imagenes/vmxobxagxut3m-mxobxagy0.jpg"
       ]
     }
   ]
