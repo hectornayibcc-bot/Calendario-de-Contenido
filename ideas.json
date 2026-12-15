@@ -316,6 +316,20 @@
       "images": [
         "imagenes/vmxocbayqoxr8-mxocbayq0.jpg"
       ]
+    },
+    {
+      "id": "vmxocczsrkqea",
+      "title": "Top 5 Mejores Cartas del Año 2026",
+      "platform": "TikTok",
+      "date": "2026-12-30",
+      "pub": "",
+      "notes": "Segun tu criterio cuales cartas fueron las mejores en el TCG, segun precio, jugabilidad, etc",
+      "script": "",
+      "done": false,
+      "created": 1797317377083,
+      "images": [
+        "imagenes/vmxocczsrkqea-mxocczsr0.jpg"
+      ]
     }
   ]
 }
